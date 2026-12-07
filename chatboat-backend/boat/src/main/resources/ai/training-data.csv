@@ -1,0 +1,12 @@
+# Extra training examples for the symptom classifier.
+# Format:  guide-slug,example sentence
+# Use the real "slug" values from your maintenance_guides table.
+# Add English, Sinhala-in-English letters (Singlish) and slang phrases. More examples = smarter model.
+# Lines starting with # are ignored. After editing, restart the app (it retrains on start-up).
+#
+# Examples (replace the slug with a real one):
+# brake-problems,brake eka weda nae
+# brake-problems,brake danna kota sound ekak enawa
+# engine-overheating,engine eka hot wenawa
+# battery-problems,battery eka dead wela start wenne nae
+# tyre-puncture,tyre eke air yanawa
