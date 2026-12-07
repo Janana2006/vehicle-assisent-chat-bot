@@ -1,4 +1,4 @@
-# Vahana AI Chatbot 🚗
+# Vahicle Assisent  AI Chatbot 🚗
 
 A multilingual vehicle-maintenance assistant for a Sri Lankan vehicle services platform. Users describe a car problem (in **English, Sinhala, Tamil or Singlish**) and the bot gives short, preliminary guidance, urgency level, estimated cost in LKR, and the type of service centre to visit.
 
